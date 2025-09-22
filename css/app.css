@@ -1,0 +1,22 @@
+/* Estilo geral do body */
+body {
+
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  background-color: rgb(162, 0, 255);
+ } /* cor de fundo clara *
+
+
+/* Estilo do card de login */
+.card {
+  border-end-end-radius: 30px; /* bordas tipo um adesivo sei lá */
+  margin-top: 65px;
+  transition:step-end;
+}
+
+/* Título do card */
+.card-title {
+  font-weight: bold;
+  color: #00ccff; /* azul padrão do Bootstrap */
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
